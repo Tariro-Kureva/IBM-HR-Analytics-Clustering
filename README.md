@@ -141,7 +141,7 @@ Auto-flag employees drifting toward at-risk cluster profiles. Proactive interven
 👉 [IMDB Sentiment Analysis — NLP & Machine Learning](https://github.com/Tariro-Kureva/IMDB-Sentiment-Analysis-NLP)
 👉 [MovieLens Rating Analysis — Collaborative Filtering](https://github.com/Tariro-Kureva/MovieLens-Rating-Analysis)
 👉 [Extreme Disaster Events in Southern Africa — Power BI](https://github.com/Tariro-Kureva/Extreme-disaster-events-Southern-Africa)
-
+👉 [IBM HR Analytics — K-Means Clustering & Attrition](https://github.com/Tariro-Kureva/IBM-HR-Analytics-Clustering)
 ---
 
 *Last updated: April 2026*
